@@ -18,3 +18,15 @@
    ./TikTok
 
    enter again 
+
+
+or 
+
+
+
+python IGban.py 
+
+
+then 8 enter then add your victim 
+
+then press 1 or 2 3 
